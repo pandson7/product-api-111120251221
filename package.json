@@ -1,0 +1,16 @@
+{
+  "name": "product-api-111120251221",
+  "version": "1.0.0",
+  "description": "",
+  "main": "insert-data.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.928.0",
+    "@aws-sdk/lib-dynamodb": "^3.928.0"
+  }
+}

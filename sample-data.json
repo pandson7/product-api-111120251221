@@ -1,0 +1,80 @@
+[
+  {
+    "productId": "prod-001",
+    "name": "iPhone 15 Pro",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 999.99,
+    "description": "Latest iPhone with advanced camera system",
+    "attributes": {
+      "color": "Natural Titanium",
+      "storage": "256GB",
+      "display": "6.1-inch Super Retina XDR"
+    }
+  },
+  {
+    "productId": "prod-002",
+    "name": "MacBook Air M3",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 1299.99,
+    "description": "Lightweight laptop with M3 chip",
+    "attributes": {
+      "processor": "Apple M3",
+      "memory": "16GB",
+      "storage": "512GB SSD"
+    }
+  },
+  {
+    "productId": "prod-003",
+    "name": "Classic Cotton T-Shirt",
+    "category": "Clothing",
+    "brand": "BasicWear",
+    "price": 24.99,
+    "description": "Comfortable cotton t-shirt for everyday wear",
+    "attributes": {
+      "material": "100% Cotton",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["White", "Black", "Navy"]
+    }
+  },
+  {
+    "productId": "prod-004",
+    "name": "Running Shoes",
+    "category": "Clothing",
+    "brand": "SportMax",
+    "price": 129.99,
+    "description": "High-performance running shoes with cushioning",
+    "attributes": {
+      "type": "Running",
+      "sizes": ["7", "8", "9", "10", "11"],
+      "technology": "Air Cushion"
+    }
+  },
+  {
+    "productId": "prod-005",
+    "name": "Ergonomic Office Chair",
+    "category": "Home & Garden",
+    "brand": "ComfortPlus",
+    "price": 299.99,
+    "description": "Adjustable office chair with lumbar support",
+    "attributes": {
+      "material": "Mesh and Fabric",
+      "adjustable": true,
+      "warranty": "5 years"
+    }
+  },
+  {
+    "productId": "prod-006",
+    "name": "JavaScript: The Good Parts",
+    "category": "Books",
+    "brand": "O'Reilly Media",
+    "price": 34.99,
+    "description": "Essential guide to JavaScript programming",
+    "attributes": {
+      "author": "Douglas Crockford",
+      "pages": 176,
+      "format": "Paperback"
+    }
+  }
+]
